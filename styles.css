@@ -172,6 +172,32 @@ button:disabled { opacity: .6; cursor: wait; }
 .form-status.ok { color: var(--ok); }
 .form-status.err { color: var(--err); }
 
+/* Case-study pages */
+.case .intro h1 { font-size: clamp(2.5rem, 1.25rem + 4.5vw, 5.5rem); line-height: 1; max-width: 22ch; }
+.case .intro .role { margin-bottom: 2rem; }
+.case .lede { margin-bottom: 0; }
+.crumb { font-size: .95rem; font-weight: 700; margin: 0 0 2.5rem; }
+.crumb a::before { content: "← "; content: "← " / ""; }
+.case-facts { grid-template-columns: repeat(4, 1fr); margin-top: 3rem; }
+.content h3.sub { font-size: 1.5rem; font-weight: 700; line-height: 1.3; margin: 3rem 0 .75rem; color: var(--strong); }
+.content > ul { max-width: 44rem; margin: 0 0 1rem; padding-left: 1.1rem; }
+.content > ul li { margin-bottom: .4rem; }
+.pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem var(--gutter); max-width: 64rem; margin: 2rem 0 1rem; }
+.pair > div { border-top: 6px solid var(--yellow); padding-top: 1rem; }
+.pair h3 { font-size: 1.35rem; font-weight: 700; margin: 0 0 .5rem; color: var(--strong); }
+.pair p, .pair ul { font-size: 1rem; margin: 0 0 .75rem; }
+.pair ul { padding-left: 1.1rem; }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem var(--gutter); margin: 2.5rem 0 0; }
+.gallery figure { margin: 0; min-width: 0; }
+.gallery .span { grid-column: 1 / -1; }
+.gallery .zoom { display: block; background: #ffffff; border: 1px solid var(--rule); }
+.gallery img { display: block; width: 100%; height: auto; }
+.gallery figcaption { font-size: .95rem; line-height: 1.5; color: var(--muted); margin-top: .75rem; max-width: 44rem; }
+.gallery figcaption a { font-weight: 700; }
+.case-next { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.5rem var(--gutter); }
+.case-next li { border-top: 6px solid var(--yellow); padding-top: 1rem; font-size: 1.2rem; font-weight: 700; }
+.case-next span { display: block; font-size: .9rem; font-weight: 400; color: var(--muted); margin-top: .25rem; }
+
 .footer { padding-top: 2rem; padding-bottom: 3rem; font-size: .9rem; color: var(--muted); border-top: 6px solid var(--yellow); }
 .footer p { margin: 0; }
 .nowrap { white-space: nowrap; }
@@ -180,6 +206,10 @@ button:disabled { opacity: .6; cursor: wait; }
   .facts { grid-template-columns: repeat(3, 1fr); }
   .project, #teaching .project { grid-template-columns: 1fr; gap: 1.5rem; }
   .projects .project:nth-child(even) .shot, #teaching .project .shot { order: 0; }
+  .case-facts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 48rem) {
+  .gallery, .pair { grid-template-columns: 1fr; }
 }
 @media (max-width: 40rem) {
   :root { --edge: 1.25rem; }

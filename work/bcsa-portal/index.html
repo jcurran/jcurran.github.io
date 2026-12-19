@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BC Safety Authority Client Portal – Jim Curran</title>
+  <meta name="description" content="Case study: UX research, structure and flow, and a vision of the future client portal for BC Safety Authority, by Jim Curran.">
+  <meta name="theme-color" content="#1b2340" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141a31" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body class="case">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead band navy">
+    <div class="masthead-inner">
+      <a class="brand" href="../../"><span class="name">Jim Curran</span></a>
+      <nav aria-label="Sections">
+        <a href="../../#about">About</a>
+        <a href="../../#work">Selected work</a>
+        <a href="../../#teaching">Teaching and speaking</a>
+        <a href="../../#experience">Experience</a>
+        <a href="../../#education">Education</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="intro band yellow">
+      <p class="crumb"><a href="../../#work">Selected work</a></p>
+      <h1>BC Safety Authority Client Portal</h1>
+      <p class="role">BC Safety Authority · UX consultant</p>
+      <p class="lede">A responsive portal for permits, invoices, and other transactions, and a vision of where the portal could go next.</p>
+    </section>
+
+    <section class="block band paper" aria-labelledby="overview">
+      <h2 id="overview">Overview</h2>
+      <div class="content">
+        <div class="project">
+          <div class="shot"><img src="portal-screens.png" alt="BC Safety Authority Client Portal on a desktop screen and a phone, showing permit and invoice status with bar charts" width="600" height="600"></div>
+          <div class="project-body">
+            <p>BC Safety Authority (BCSA) brought me in to consult on integrating UX while its internal software development teams were being reorganized around Lean and Agile principles.</p>
+            <p>The Client Portal project aimed to give a third-party planning, permitting, and licensing management system, built on Microsoft technologies, a modern JavaScript/HTML5 front end. The base system wasn’t designed for public access. A Silverlight-based public front end had been added, but it had problems:</p>
+            <ul>
+              <li>BCSA’s clients found it difficult to use</li>
+              <li>It needed a browser plug-in</li>
+              <li>It couldn’t be made responsive for mobile devices</li>
+            </ul>
+            <p>The Client Portal would solve these problems with built-in browser functionality instead of a plug-in.</p>
+          </div>
+        </div>
+
+        <div class="facts case-facts">
+          <div class="fact">
+            <h3>Short term</h3>
+            <p>Join the client portal development team, and show the benefits of UX involvement quickly</p>
+          </div>
+          <div class="fact">
+            <h3>Medium term</h3>
+            <p>Integrate UX activities, such as Sprint 0 design research and task-focused user testing, into BCSA’s development processes</p>
+          </div>
+          <div class="fact">
+            <h3>Long term</h3>
+            <p>Visualize the future client portal, to build shared context and secure funding for ongoing development</p>
+          </div>
+          <div class="fact">
+            <h3>Built with</h3>
+            <p>Angular/Bootstrap, Kendo Grid</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band navy" aria-labelledby="research">
+      <h2 id="research">Research</h2>
+      <div class="content">
+        <p>I wanted to understand the user types, the tasks they’d need to do, and where they’d do them. I also wanted to understand the capabilities of the back-end systems, the APIs, and the front-end frameworks.</p>
+
+        <h3 class="sub">Understanding the users</h3>
+        <p>The research focused on two primary user types, contractors and asset owners. To learn about them, I used:</p>
+        <ul>
+          <li>Interviews with BCSA subject-matter experts</li>
+          <li>Client survey results and notes from meetings with major clients</li>
+          <li>Clients’ own record-keeping spreadsheets</li>
+          <li>The questions clients most often asked the call centre</li>
+          <li>Task analyses</li>
+          <li>Testing of mockups and prototypes with clients</li>
+        </ul>
+
+        <h3 class="sub">Understanding the systems</h3>
+        <p>I also looked at which users and tasks the current external system supported, and which the current and future internal systems supported. That meant reviewing:</p>
+        <ul>
+          <li>Early portal iterations (MVPs)</li>
+          <li>MyConnection, the existing client-facing system</li>
+          <li>STAR, the internal system</li>
+          <li>The APIs</li>
+          <li>The front-end frameworks in use – Angular/Bootstrap and Kendo Grid</li>
+        </ul>
+
+        <div class="gallery">
+          <figure>
+            <a class="zoom" href="cp-0research-tasks.png"><img src="cp-0research-tasks.png" alt="Table of common client requests and questions about permits, invoices, and units, each matched to a task the portal should support, such as View status of permits, Pay invoice, and Register or deregister a unit" width="958" height="1198" loading="lazy"></a>
+            <figcaption>Client requests and questions, matched to the tasks the portal would need to support.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="0research-myconn.png"><img src="0research-myconn.png" alt="The MyConnection Apply for a Permit page, with permit type and work class menus, an empty Location of Work grid, a contact search grid, and an attachments area" width="800" height="1200" loading="lazy"></a>
+            <figcaption>MyConnection, the existing client-facing system.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="0research-getpermit-api.png"><img src="0research-getpermit-api.png" alt="JSON response from the Get permit by ID API call, listing permit fields such as issue date, expiry date, district, permit type, permit status, and work class" width="1200" height="1422" loading="lazy"></a>
+            <figcaption>API research – what the API returns when getting a permit by ID.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band paper" aria-labelledby="users">
+      <h2 id="users">Users and tasks</h2>
+      <div class="content">
+        <div class="pair">
+          <div>
+            <h3>Contractors</h3>
+            <p>Companies licensed by BCSA to do certain types of work in the province – electrical, gas, boiler, pressure vessel, refrigeration, and elevating device contractors. Their tasks included:</p>
+            <ul>
+              <li>Taking out installation permits, and making a declaration or requesting an inspection</li>
+              <li>Sorting, filtering, and searching lists of sites and permits</li>
+              <li>Renewing licences</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Asset owners</h3>
+            <p>Large clients with many units, such as boilers and elevators, and multiple operating permits for those units. Their tasks included:</p>
+            <ul>
+              <li>Viewing and paying invoices</li>
+              <li>Sorting and filtering lists of sites, units, permits, and invoices</li>
+              <li>Downloading operating permits</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band navy" aria-labelledby="structure">
+      <h2 id="structure">Structure and flow</h2>
+      <div class="content">
+        <p>From the user and system research, a structure began to emerge. The items users cared about lent themselves to lists, shown as tables (grids), with drill-down to detailed views of individual items. The flows for different item types, such as permits, invoices, and licences, could be aligned to give a predictable experience.</p>
+
+        <div class="gallery">
+          <figure class="span">
+            <a class="zoom" href="0analysis-ao-tasks.png"><img src="0analysis-ao-tasks.png" alt="Spreadsheet comparing tasks such as list, view details, download PDF, pay, and request across invoices, permits, inspections, non-compliances, units, licences, and certifications" width="1404" height="393" loading="lazy"></a>
+            <figcaption>User and system research showed common tasks across item types.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="1sketch-highlevel36.png"><img src="1sketch-highlevel36.png" alt="Pen sketch of the portal’s flow, from log-in to a dashboard, then to lists of operating permits, units, invoices, licences, and certifications, each leading to a detail page" width="767" height="686" loading="lazy"></a>
+            <figcaption>Each item type could get a similar treatment – a flow from the dashboard or main menu, to a grid, to a detailed view.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="2flow-mvp3-ao1.png"><img src="2flow-mvp3-ao1.png" alt="Wireframe flow diagram dated August 2015, with the flows already in MVP2 in orange and the new MVP3 flows for operating permits, invoices, licences, and certifications in blue" width="1600" height="1000" loading="lazy"></a>
+            <figcaption>The initial proposal, showing the existing flow and a glimpse of future flows.</figcaption>
+          </figure>
+          <figure class="span">
+            <a class="zoom" href="2flow-mvp3-ao3.png"><img src="2flow-mvp3-ao3.png" alt="Refined wireframe flow diagram dated November 2015, colour-coded for flows already built, flows coming next, and future flows, from log-in through the dashboard to lists and detail pages" width="1250" height="850" loading="lazy"></a>
+            <figcaption>Further refinement of the flows.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band paper" aria-labelledby="future">
+      <h2 id="future">Envisioning the future portal</h2>
+      <div class="content">
+        <p>I worked with BCSA leadership to visualize the future client portal. The goal was to build shared context among the developers, managers, executives, and board, and to secure funding for ongoing client portal development.</p>
+
+        <h3 class="sub">Role-based layout</h3>
+        <p>Contractors and asset owners have different concerns, so the content changes within a stable structure. On the home page, the main menu items and the dashboard modules change with the user’s role.</p>
+
+        <div class="gallery">
+          <figure>
+            <a class="zoom" href="future-ao-home.png"><img src="future-ao-home.png" alt="Asset owner home page mockup with notifications, an amount due with a Pay now button, a list of permits expiring soon, a safety score panel, and safety news" width="1200" height="900" loading="lazy"></a>
+            <figcaption>Asset owners are mainly concerned with operating permits and invoices that need to be paid.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="future-contractor-home.png"><img src="future-contractor-home.png" alt="Contractor home page mockup with a chart of active permits and their value, a safety score panel, and safety news and events" width="1200" height="900" loading="lazy"></a>
+            <figcaption>Contractors are mainly concerned with installation permits and their value, licences, and certifications.</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="sub">Safety score</h3>
+        <p>The idea behind a safety score was to take data already available to BCSA and use it to encourage participation in the safety system. Metrics considered for the score included:</p>
+        <ul>
+          <li>Inspection pass rate</li>
+          <li>Average rating of as-found hazards</li>
+          <li>Number of non-compliances found</li>
+          <li>Number of days non-compliances stayed unresolved</li>
+          <li>Number of enforcement actions taken</li>
+          <li>Number of expired permits</li>
+          <li>Number of complaints</li>
+        </ul>
+        <p>The challenge was to present these metrics in one unified display, while still letting each one be read on its own.</p>
+
+        <div class="gallery">
+          <figure class="span">
+            <a class="zoom" href="safety-score-small.png"><img src="safety-score-small.png" alt="Five versions of a small safety score panel showing a score of 92 out of 100, with bar charts for each metric" width="1305" height="630" loading="lazy"></a>
+            <figcaption>Iterations of the summary display – first with bar colour showing severity, then experiments with different bar colours and value treatments, and finally a scale and marker.</figcaption>
+          </figure>
+          <figure class="span">
+            <a class="zoom" href="safety-score-large1.png"><img src="safety-score-large1.png" alt="Two versions of a detailed safety score page, with a score history chart, each metric compared to the average for similar organizations, and organization filters" width="1400" height="595" loading="lazy"></a>
+            <figcaption>Iterations of the detailed display – first adding historical data in the small graph and the averages for context (the blue bars), then interactivity and a text summary.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="safety-score-sketches.png"><img src="safety-score-sketches.png" alt="Pen sketches exploring safety score charts, time period controls, a red, yellow, and green risk scale, and letter grades" width="1200" height="1665" loading="lazy"></a>
+            <figcaption>Exploring the safety score as letter grades.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="safety-score-grades.png"><img src="safety-score-grades.png" alt="Five mockups presenting a contractor’s safety score as letter grades, using tables, stacked bar charts, colour scales, and an area chart" width="1400" height="1096" loading="lazy"></a>
+            <figcaption>Different ways to present the safety score as letter grades.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band yellow" aria-labelledby="more">
+      <h2 id="more">More earlier work</h2>
+      <div class="content">
+        <ul class="case-next">
+          <li><a href="../textl8r/">TEXTL8R</a><span>A safe driving app for Iowa teen drivers and their parents</span></li>
+          <li><a href="../diagrams/">Technical diagrams and documentation</a><span>Hosting-centre diagrams, plus conceptual and procedural documentation</span></li>
+          <li><a href="../../#work">All selected work</a><span>Back to the home page</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer band navy">
+      <p>© <span id="year">2026</span> Jim Curran · Vancouver, British Columbia</p>
+    </footer>
+  </main>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

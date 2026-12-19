@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TEXTL8R – Jim Curran</title>
+  <meta name="description" content="Case study: interaction and visual design of TEXTL8R, a safe driving app for Iowa teen drivers and their parents, by Jim Curran.">
+  <meta name="theme-color" content="#1b2340" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141a31" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body class="case">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead band navy">
+    <div class="masthead-inner">
+      <a class="brand" href="../../"><span class="name">Jim Curran</span></a>
+      <nav aria-label="Sections">
+        <a href="../../#about">About</a>
+        <a href="../../#work">Selected work</a>
+        <a href="../../#teaching">Teaching and speaking</a>
+        <a href="../../#experience">Experience</a>
+        <a href="../../#education">Education</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="intro band yellow">
+      <p class="crumb"><a href="../../#work">Selected work</a></p>
+      <h1>TEXTL8R</h1>
+      <p class="role">Iowa Department of Transportation, with Aegis Mobility · <span class="nowrap">2013–2015</span></p>
+      <p class="lede">A safe driving app for Iowa teen drivers and their parents, on phones, tablets, and the desktop.</p>
+    </section>
+
+    <section class="block band paper" aria-labelledby="overview">
+      <h2 id="overview">Overview</h2>
+      <div class="content">
+        <div class="project">
+          <div class="shot"><img src="textl8r-feature.png" alt="TEXTL8R on a desktop monitor, an iPhone, and an Android phone, showing a safe driving score, a trip map, and event counts" width="600" height="600"></div>
+          <div class="project-body">
+            <p>The Iowa Department of Transportation (Iowa DOT) wanted a new Iowa DOT-branded mobile app to monitor the driving habits of Iowa teen drivers. The app was to “leverage the capabilities of the smartphone to block incoming calls and texts while the phone is in motion, monitor phone speed as compared to posted speed limits, and upload completed trips for later viewing in a parent portal.” The parent portal was “to establish a record of the teen drivers’ performance and behavior while driving and to allow the trip results to be reviewed by parents.”</p>
+            <p>Aegis Mobility put forward a proposal, and in fall 2013 we won the contract to create and deliver the TEXTL8R app. It became my main focus. I represented the Aegis development organization throughout the relationship, from conception through development and testing, up to handoff to the Aegis support organization when the production client was ready.</p>
+            <p>TEXTL8R was released to Iowa DOT for rollout in early 2015.</p>
+          </div>
+        </div>
+
+        <div class="facts case-facts">
+          <div class="fact">
+            <h3>Client</h3>
+            <p>Iowa Department of Transportation</p>
+          </div>
+          <div class="fact">
+            <h3>Deliverables</h3>
+            <p>Wireframes, mockups, presentations, and styled iOS, Android, and desktop UI</p>
+          </div>
+          <div class="fact">
+            <h3>Activities</h3>
+            <p>Information design, software development, and client relationship management</p>
+          </div>
+          <div class="fact">
+            <h3>Tools</h3>
+            <p>Illustrator, Photoshop, Visio, Excel, Keynote, pen and paper</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band navy" aria-labelledby="design">
+      <h2 id="design">Design work</h2>
+      <div class="content">
+        <p>The app had to work for both teen drivers and their parents, in a native app on iOS and Android phones and tablets, in a mobile browser, and in a desktop browser.</p>
+
+        <div class="gallery">
+          <figure class="span">
+            <a class="zoom" href="20-form-factors.png"><img src="20-form-factors.png" alt="Pen sketch of layouts for admin and driver views on phone, tablet, and desktop, in thin and thick client versions and in portrait and landscape" width="1500" height="975" loading="lazy"></a>
+            <figcaption>All the form factors to support – phone and tablet versions of the thick client (iOS and Android), the thin client (a mobile browser version), and the desktop browser version.</figcaption>
+          </figure>
+          <figure class="span">
+            <a class="zoom" href="23-login-flow.jpg"><img src="23-login-flow.jpg" alt="Pen sketch of five ways to arrive at the login screen – as the main admin, as another admin before or after setup, and as a teen driver before or after setup" width="1200" height="579" loading="lazy"></a>
+            <figcaption>The different ways parents and teens might arrive at the login screen.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="35-selectteam2.jpg"><img src="35-selectteam2.jpg" alt="Pen sketch of removing a driver – a long press on the driver opens a Remove driver option, a confirmation, and then a toast message, shown on phone and tablet" width="1200" height="733" loading="lazy"></a>
+            <figcaption>Interaction design for a parent removing a driver from a family, on phone and tablet.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="34-remove-driver.jpg"><img src="34-remove-driver.jpg" alt="Wireframes of removing a driver from a family on phone and tablet, with the Remove driver command highlighted in each" width="1200" height="600" loading="lazy"></a>
+            <figcaption>A wireframe formalizing the interaction design for removing a driver from the family.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band paper" aria-labelledby="dashboard">
+      <h2 id="dashboard">The parent’s dashboard</h2>
+      <div class="content">
+        <p>The dashboard shows parents how each driver did on a trip. Each type of event, such as sent texts or tampers, has its own bar gauge.</p>
+
+        <div class="gallery">
+          <figure>
+            <a class="zoom" href="41-dash-gauges2.png"><img src="41-dash-gauges2.png" alt="Pen sketch of a dashboard report item for tampers, labelling its icon, label, counter, duration, and scale, with notes on colour changes" width="1100" height="747" loading="lazy"></a>
+            <figcaption>Construction of the bar gauges for the dashboard.</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="42-gauges.png"><img src="42-gauges.png" alt="Annotated bar gauge for tampers, explaining the icon colour, the logarithmic scale, the event count for the last trip, the trip duration, and the driver’s rolling average" width="1200" height="477" loading="lazy"></a>
+            <figcaption>A formal description of how the bar gauges should work.</figcaption>
+          </figure>
+          <figure class="span">
+            <a class="zoom" href="49-dash-evolution1.png"><img src="49-dash-evolution1.png" alt="Five phone screens showing the parent’s dashboard as it evolved, from plain green bars to coloured event icons, a safe driving score, and bars comparing each trip with the driver’s average" width="1850" height="660" loading="lazy"></a>
+            <figcaption>The evolution of the TEXTL8R parent’s dashboard.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band yellow" aria-labelledby="more">
+      <h2 id="more">More earlier work</h2>
+      <div class="content">
+        <ul class="case-next">
+          <li><a href="../bcsa-portal/">BC Safety Authority Client Portal</a><span>Research, structure and flow, and a vision of the future portal</span></li>
+          <li><a href="../diagrams/">Technical diagrams and documentation</a><span>Hosting-centre diagrams, plus conceptual and procedural documentation</span></li>
+          <li><a href="../../#work">All selected work</a><span>Back to the home page</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer band navy">
+      <p>© <span id="year">2026</span> Jim Curran · Vancouver, British Columbia</p>
+    </footer>
+  </main>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

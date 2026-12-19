@@ -4,15 +4,15 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Contact form: validate, then send to Formspree without leaving the page.
 // Without JavaScript the form still posts to Formspree normally.
 const form = document.getElementById('contact-form');
-const status = form.querySelector('.form-status');
-const button = form.querySelector('button[type="submit"]');
+const status = form?.querySelector('.form-status');
+const button = form?.querySelector('button[type="submit"]');
 
 function setStatus(text, kind) {
   status.textContent = text;
   status.className = 'form-status' + (kind ? ' ' + kind : '');
 }
 
-form.addEventListener('submit', async (event) => {
+form?.addEventListener('submit', async (event) => {
   event.preventDefault();
 
   const fields = [...form.querySelectorAll('input[required], textarea[required]')];
