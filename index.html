@@ -18,16 +18,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="masthead band navy">
-    <div class="masthead-inner">
-      <a class="brand" href="#about"><span class="name">Jim Curran</span></a>
-      <nav aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#teaching">Teaching and speaking</a>
+    <div class="grid">
+      <a class="brand col-a" href="#top"><span class="name">Jim Curran</span></a>
+      <nav class="col-bc" aria-label="Sections">
         <a href="#work">Selected work</a>
+        <a href="#teaching">Teaching and speaking</a>
+        <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -36,265 +36,296 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="intro band yellow" id="about">
-      <h1>Jim Curran</h1>
-      <p class="role">Senior Consultant - UX/UI, Esri Canada · Vancouver, British Columbia</p>
-      <p class="kicker"><span>UX/UI design</span><span class="sep"> · </span><span>Consulting</span><span class="sep"> · </span><span>Teaching</span></p>
-      <p class="lede">I’m a senior UX/UI designer at Esri Canada. I design and build interfaces for geographic information system (GIS) software projects, and I teach a course on designing ArcGIS web apps.</p>
-      <a class="cta" href="#contact">Get in touch</a>
-    </section>
-
-    <section class="block band paper">
-      <h2>About</h2>
-      <div class="content">
-        <p>I’ve been designing interfaces and explaining complex systems since 2008 – first as an information designer for wireless network and mobile software companies, then as a design consultant, and since 2017 at Esri Canada and Esri.</p>
-        <p>My background is in psychology, ergonomics, and information design. That shapes how I work – I start from what people need to do and how they perceive what’s in front of them, then design and build the interface around it.</p>
-
-        <div class="facts">
-          <div class="fact">
-            <h3>Tools</h3>
-            <p>Figma, Miro, FigJam, Illustrator, Excel, Claude, Microsoft 365 Copilot, GitHub Copilot, Visual Studio, React, Angular/Bootstrap, browser Inspect tool, whiteboard, pen and paper</p>
-          </div>
-          <div class="fact">
-            <h3>Certifications</h3>
-            <ul>
-              <li>Certified UX Professional (Smashing)</li>
-              <li>UX Certification (NNGroup)</li>
-              <li>ArcGIS Online Administration Associate 2026</li>
-            </ul>
-          </div>
-          <div class="fact">
-            <h3>Links</h3>
-            <ul>
-              <li><a href="https://www.linkedin.com/in/jecurran3" rel="noopener">LinkedIn</a></li>
-            </ul>
-          </div>
+    <section class="intro band yellow" id="top">
+      <div class="grid">
+        <div class="col-all">
+          <h1>Jim Curran</h1>
+          <p class="role">Senior Consultant - UX/UI, Esri Canada · Vancouver, British Columbia</p>
+        </div>
+        <div class="col-ab">
+          <p class="lede">I’m a senior UX/UI designer at Esri Canada. I design and build interfaces for geographic information system (GIS) software projects, and I teach a course on designing ArcGIS web apps.</p>
+          <a class="cta" href="#contact">Get in touch</a>
         </div>
       </div>
     </section>
 
-    <section class="block band yellow" id="teaching">
-      <h2>Teaching and speaking</h2>
-      <div class="content">
-
-        <article class="project">
-          <div class="shot wide"><img src="images/speaking.jpg" alt="Jim Curran speaking on stage at a lectern with two laptops, in front of a purple curtain" width="1200" height="800" loading="lazy"></div>
-          <div class="project-body">
-            <h3>Designing ArcGIS Web Apps Using UX/UI Principles</h3>
-            <p class="meta">Esri Canada · One-day course · <span class="nowrap">2025–2026</span></p>
-            <p>A course on applying user-centred design principles and practices to apps built with Esri’s app builders. I conceived and designed the course, and developed the slides and workbook. I first delivered it in November 2025, then taught it 12 times in 2026, in internal, public, and client-specific classes.</p>
-            <p>In December 2026 I introduced a new version. One disaster-shelter scenario runs through every activity, and students finish by building part of an app in Experience Builder.</p>
-          </div>
-        </article>
-
-        <h3 class="minor">Talks</h3>
-        <ul class="talks">
-          <li><strong>UX Best Practices: Accessibility and Theming</strong><span>WhereNext, September 2026</span></li>
-          <li><strong>UX Best Practices</strong><span>WhereNext BC, June 2026, and WhereNext Yukon, July 2026</span></li>
-          <li><strong>UX/UI design for demonstrations and app configurations</strong><span>Esri Canada Inspire, June 2025 – co-presented, with an edited version for the Technical Support Specialists’ virtual team meeting in August</span></li>
-          <li><strong>Building an app with Experience Builder</strong><span>VicGIS “Ask Me Anything”, November 2025 – a tutorial-style walkthrough, following UX/UI best practices, for municipalities in the greater Victoria area</span></li>
-        </ul>
-
-        <h3 class="minor">Services</h3>
-        <p>With a colleague, I created Esri Canada’s UX/UI Review packaged service, an expert review that pinpoints UX and UI problems in a client’s GIS applications or websites and identifies solutions.</p>
+    <section class="band navy" id="work">
+      <div class="grid">
+        <h2 class="col-a">Selected work</h2>
+        <p class="col-bc lead">Recent consulting projects at Esri Canada and product design work on ArcGIS Indoors at Esri, followed by more work from 2026 and earlier work from my portfolio.</p>
       </div>
-    </section>
 
-    <section class="block band navy" id="work">
-      <h2>Selected work</h2>
-      <div class="content">
-        <p>Recent consulting projects at Esri Canada and product design work on ArcGIS Indoors at Esri, followed by more work from 2026 and earlier work from my portfolio.</p>
-
-        <div class="projects">
-          <article class="project">
-            <div class="shot wide"><img src="images/etecs.jpg" alt="Dark-themed ETECS map of downtown Edmonton showing transit lines and sensor locations, above a 3D scene with a ground-level sensor pop-up reporting temperature, humidity, air quality, and occupancy" width="1200" height="1014" loading="lazy"></div>
-            <div class="project-body">
-              <h3>Edmonton Transit Enhanced Community Safety System (ETECS)</h3>
+      <!-- work-picker.js turns these groups into tabs and thumbnails. Without it, every project shows in order. -->
+      <div class="work-groups">
+        <div class="work-group">
+          <h3>Recent projects</h3>
+          <article class="work-item grid" data-label="ETECS">
+            <div class="work-text col-a">
+              <h4>Edmonton Transit Enhanced Community Safety System (ETECS)</h4>
               <p class="meta">Edmonton Police Service, with Esri Canada · 2025</p>
               <p>A multi-year, federally funded initiative led by the Edmonton Police Service to improve safety and situational awareness in and around Edmonton’s Churchill LRT Station. I designed the dark-theme cartography for the project’s maps and 3D scenes, and the web portal that gives access to its work products. With Esri Canada colleagues, I also designed and built the sensor dashboards and a StoryMap about the project.</p>
               <p class="tools">Scene Viewer, Map Viewer, Dashboards, Experience Builder, StoryMaps, Sites</p>
             </div>
+            <div class="work-image col-bc"><img class="show-bottom" src="images/etecs.jpg" alt="Dark-themed ETECS map of downtown Edmonton showing transit lines and sensor locations, above a 3D scene with a ground-level sensor pop-up reporting temperature, humidity, air quality, and occupancy" width="1200" height="1014" loading="lazy"></div>
           </article>
-
-          <article class="project">
-            <div class="shot wide"><img src="images/newwest.jpg" alt="Two City of New Westminster pages – the Seven Bold Steps dashboard with photo tiles and a greenhouse gas chart, and a detailed page for one Bold Step with progress tables" width="1200" height="1349" loading="lazy"></div>
-            <div class="project-body">
-              <h3>Climate Action Dashboard</h3>
+          <article class="work-item grid" data-label="Climate Action Dashboard">
+            <div class="work-text col-a">
+              <h4>Climate Action Dashboard</h4>
               <p class="meta">City of New Westminster · <span class="nowrap">2025–2026</span></p>
               <p>A dashboard and a set of detailed pages, one for each of the city’s Seven Bold Steps, that track New Westminster’s progress toward its climate goals. I worked on the design and implementation.</p>
               <p class="tools">Dashboards, Experience Builder, Hub</p>
             </div>
+            <div class="work-image col-bc"><img src="images/newwest.jpg" alt="Two City of New Westminster pages – the Seven Bold Steps dashboard with photo tiles and a greenhouse gas chart, and a detailed page for one Bold Step with progress tables" width="1200" height="1349" loading="lazy"></div>
           </article>
-
-          <article class="project">
-            <div class="shot wide"><img src="images/mcsc.jpg" alt="Map of Canada with red markers showing the locations of active missing child cases" width="990" height="768" loading="lazy"></div>
-            <div class="project-body">
-              <h3>Missing Children Society of Canada apps</h3>
+          <article class="work-item grid" data-label="Missing Children Society of Canada">
+            <div class="work-text col-a">
+              <h4>Missing Children Society of Canada apps</h4>
               <p class="meta">Missing Children Society of Canada · 2025</p>
               <p>UX/UI reviews of the society’s new progressive web app and its existing Experience Builder app. With a colleague, I analyzed the findings, then designed and built a new version of the Experience Builder app that’s easier to maintain.</p>
               <p class="tools">Experience Builder</p>
             </div>
+            <div class="work-image col-bc"><img class="show-centre" src="images/mcsc.jpg" alt="Map of Canada with red markers showing the locations of active missing child cases" width="990" height="768" loading="lazy"></div>
           </article>
-
-          <article class="project">
-            <div class="shot wide"><img src="images/fpe.jpg" alt="ArcGIS Indoors Floor Plan Editor showing an office floor plan, with drawing tools in a left-hand action bar and a floor selector on the right" width="1200" height="790" loading="lazy"></div>
-            <div class="project-body">
-              <h3>ArcGIS Indoors Floor Plan Editor</h3>
+          <article class="work-item grid" data-label="Floor Plan Editor">
+            <div class="work-text col-a">
+              <h4>ArcGIS Indoors Floor Plan Editor</h4>
               <p class="meta">Esri · Lead product designer · <span class="nowrap">2022–2024</span></p>
               <p>A new web application for drawing and editing indoor floor plans – units, walls, entryways, windows, and furniture. Its users include data engineers and facilities managers, and neither group is likely to have used drawing applications such as AutoCAD, Revit, or Illustrator. The first release was in ArcGIS Enterprise 11.2 in November 2023, followed by ArcGIS Online in May 2024.</p>
             </div>
+            <div class="work-image col-bc"><img src="images/fpe.jpg" alt="ArcGIS Indoors Floor Plan Editor showing an office floor plan, with drawing tools in a left-hand action bar and a floor selector on the right" width="1200" height="790" loading="lazy"></div>
           </article>
-
-          <article class="project">
-            <div class="shot wide"><img src="images/spaceplanner.jpg" alt="ArcGIS Indoors Space Planner prototype showing a floor plan coloured by organization area, with a units list and an Allocate to button" width="1200" height="740" loading="lazy"></div>
-            <div class="project-body">
-              <h3>ArcGIS Indoors Space Planner</h3>
+          <article class="work-item grid" data-label="Space Planner">
+            <div class="work-text col-a">
+              <h4>ArcGIS Indoors Space Planner</h4>
               <p class="meta">Esri · Product designer · <span class="nowrap">2022–2024</span></p>
               <p>New features for an existing space planning application, including occupant assignment, workspace areas, business units, and allocating units to organization areas. Several shipped in 2024 ArcGIS Online and ArcGIS Enterprise releases.</p>
             </div>
+            <div class="work-image col-bc"><img class="show-centre" src="images/spaceplanner.jpg" alt="ArcGIS Indoors Space Planner prototype showing a floor plan coloured by organization area, with a units list and an Allocate to button" width="1200" height="740" loading="lazy"></div>
           </article>
         </div>
 
-        <h3 class="minor">More from 2026</h3>
-        <div class="earlier recent">
-          <article class="mini">
-            <h4>Calcite design system and AI skills</h4>
-            <p class="meta">Design systems · 2026</p>
-            <p>I compared Esri’s Calcite Figma UI kit with the published code and used the results to write design rules. I also published the kit as a team Figma library, and built reusable AI skills for designing with Calcite, specifying apps for Esri’s app builders, and reviewing the UX of web map apps.</p>
-          </article>
+        <div class="work-group">
+          <h3>More from 2026</h3>
+          <div class="thirds">
+            <article class="work-text">
+              <h4>TransLink Enterprise Site pilot</h4>
+              <p class="meta">TransLink, with Esri Canada · 2026</p>
+              <p>A pilot site that TransLink was building with ArcGIS Enterprise Sites. I held the discovery interview, guided the design in working sessions, and built a reference site. I also wrote the design documentation that we handed over.</p>
+            </article>
+            <article class="work-text">
+              <h4>Calcite design system and AI skills</h4>
+              <p class="meta">Design systems · 2026</p>
+              <p>I compared Esri’s Calcite Figma UI kit with the published code and used the results to write design rules. I also published the kit as a team Figma library, and built reusable AI skills for designing with Calcite, specifying apps for Esri’s app builders, and reviewing the UX of web map apps.</p>
+            </article>
+            <article class="work-text">
+              <h4>Sales brief agent</h4>
+              <p class="meta">Esri Canada · 2026</p>
+              <p>A Copilot agent that turns a service request into a short internal sales brief, and flags missing information instead of guessing. I wrote the skills behind it and set up a flow that turns a finished brief into a draft SharePoint page.</p>
+            </article>
+          </div>
         </div>
 
-        <h3 class="minor">Earlier work</h3>
-        <div class="earlier">
-          <article class="mini">
-            <div class="shot"><img src="images/gama.png" alt="Three Assessment Analyst GAMA screens – a map search with property results, a property valuation record, and a work queue table" width="480" height="480" loading="lazy"></div>
-            <h4>Assessment Analyst GAMA</h4>
-            <p class="meta">Esri Canada · Lead product designer · Until 2022</p>
-            <p>A GIS-enabled, cloud-based web application for mass appraisal of real and personal property, used by assessment organizations in several North American jurisdictions. I led its user experience and visual design.</p>
+        <div class="work-group whole-images">
+          <h3>Earlier work</h3>
+          <article class="work-item grid" data-label="Assessment Analyst GAMA">
+            <div class="work-text col-a">
+              <h4>Assessment Analyst GAMA</h4>
+              <p class="meta">Esri Canada · Lead product designer · Until 2022</p>
+              <p>A GIS-enabled, cloud-based web application for mass appraisal of real and personal property, used by assessment organizations in several North American jurisdictions. I led its user experience and visual design.</p>
+            </div>
+            <div class="work-image col-bc"><img src="images/gama.png" alt="Three Assessment Analyst GAMA screens – a map search with property results, a property valuation record, and a work queue table" width="480" height="480" loading="lazy"></div>
           </article>
+          <article class="work-item grid" data-label="BC Safety Authority">
+            <div class="work-text col-a">
+              <h4>BC Safety Authority Client Portal</h4>
+              <p class="meta">BC Safety Authority · UX consultant</p>
+              <p>A responsive Angular/Bootstrap portal for permits, invoices, and other transactions, replacing a hard-to-use Silverlight front end. I also helped bring design research and user testing into BCSA’s Lean and Agile process.</p>
+            </div>
+            <div class="work-image col-bc"><img src="images/bcsa-portal.png" alt="BC Safety Authority Client Portal home page on desktop and phone, showing permit and invoice status with bar charts" width="600" height="600" loading="lazy"></div>
+          </article>
+          <article class="work-item grid" data-label="TEXTL8R">
+            <div class="work-text col-a">
+              <h4>TEXTL8R</h4>
+              <p class="meta">Iowa Department of Transportation, with Aegis Mobility · <span class="nowrap">2013–2015</span></p>
+              <p>A safe driving app for Iowa teen drivers and their parents. I designed the phone, tablet, and desktop interfaces and represented the Aegis development organization from conception to handoff.</p>
+            </div>
+            <div class="work-image col-bc"><img src="images/textl8r.png" alt="TEXTL8R on a desktop monitor, an iPhone, and an Android phone, showing a safe driving score, trip map, and event counts" width="600" height="600" loading="lazy"></div>
+          </article>
+          <article class="work-item grid" data-label="Technical diagrams">
+            <div class="work-text col-a">
+              <h4>Technical diagrams and documentation</h4>
+              <p class="meta">Information design · Telecommunications</p>
+              <p>Hosting-centre connectivity diagrams, including VLANs and virtual hosts, plus conceptual and procedural documentation for complex telecommunications products.</p>
+            </div>
+            <div class="work-image col-bc"><img src="images/diagrams.png" alt="Network diagram showing servers connected to private, inside, and management networks with labelled connection points" width="600" height="600" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+      <script src="work-picker.js"></script>
+    </section>
 
-          <article class="mini">
-            <div class="shot"><img src="images/bcsa-portal.png" alt="BC Safety Authority Client Portal home page on desktop and phone, showing permit and invoice status with bar charts" width="600" height="600" loading="lazy"></div>
-            <h4>BC Safety Authority Client Portal</h4>
-            <p class="meta">BC Safety Authority · UX consultant</p>
-            <p>A responsive Angular/Bootstrap portal for permits, invoices, and other transactions, replacing a hard-to-use Silverlight front end. I also helped bring design research and user testing into BCSA’s Lean and Agile process.</p>
-          </article>
-
-          <article class="mini">
-            <div class="shot"><img src="images/textl8r.png" alt="TEXTL8R on a desktop monitor, an iPhone, and an Android phone, showing a safe driving score, trip map, and event counts" width="600" height="600" loading="lazy"></div>
-            <h4>TEXTL8R</h4>
-            <p class="meta">Iowa Department of Transportation, with Aegis Mobility · <span class="nowrap">2013–2015</span></p>
-            <p>A safe driving app for Iowa teen drivers and their parents. I designed the phone, tablet, and desktop interfaces and represented the Aegis development organization from conception to handoff.</p>
-          </article>
-
-          <article class="mini">
-            <div class="shot"><img src="images/diagrams.png" alt="Network diagram showing servers connected to private, inside, and management networks with labelled connection points" width="600" height="600" loading="lazy"></div>
-            <h4>Technical diagrams and documentation</h4>
-            <p class="meta">Information design · Telecommunications</p>
-            <p>Hosting-centre connectivity diagrams, including VLANs and virtual hosts, plus conceptual and procedural documentation for complex telecommunications products.</p>
-          </article>
+    <section class="band paper" id="teaching">
+      <div class="grid">
+        <h2 class="col-a">Teaching and speaking</h2>
+        <div class="col-bc drop">
+          <h3 class="title">Designing ArcGIS Web Apps Using UX/UI Principles</h3>
+          <p class="meta">Esri Canada · One-day course · <span class="nowrap">2025–2026</span></p>
+          <div class="halves">
+            <p>A course on applying user-centred design principles and practices to apps built with Esri’s app builders. I conceived and designed the course, and developed the slides and workbook. I first delivered it in November 2025, then taught it 12 times in 2026, in internal, public, and client-specific classes.</p>
+            <p>In December 2026 I introduced a new version. One disaster-shelter scenario runs through every activity, and students finish by building part of an app in Experience Builder.</p>
+          </div>
+        </div>
+        <div class="col-a"><img src="images/speaking.jpg" alt="Jim Curran speaking on stage at a lectern with two laptops, in front of a purple curtain" width="1200" height="800" loading="lazy"></div>
+        <div class="col-b">
+          <h3>Talks</h3>
+          <ul class="entries">
+            <li><strong>UX Best Practices: Accessibility and Theming</strong><span>WhereNext, September 2026</span></li>
+            <li><strong>UX Best Practices</strong><span>WhereNext BC, June 2026, and WhereNext Yukon, July 2026</span></li>
+            <li><strong>UX/UI design for demonstrations and app configurations</strong><span>Esri Canada Inspire, June 2025 – co-presented, with an edited version for the Technical Support Specialists’ virtual team meeting in August</span></li>
+            <li><strong>Building an app with Experience Builder</strong><span>VicGIS “Ask Me Anything”, November 2025 – a tutorial-style walkthrough, following UX/UI best practices, for municipalities in the greater Victoria area</span></li>
+          </ul>
+        </div>
+        <div class="col-c">
+          <h3>Services</h3>
+          <p>With a colleague, I created Esri Canada’s UX/UI Review packaged service, an expert review that pinpoints UX and UI problems in a client’s GIS applications or websites and identifies solutions.</p>
         </div>
       </div>
     </section>
 
-    <section class="block band paper" id="experience">
-      <h2>Experience</h2>
-      <div class="content">
-        <div class="job">
-          <h3>Senior Consultant - UX/UI</h3>
-          <p class="dates">January 2025 – present</p>
-          <p class="org">Esri Canada</p>
-        </div>
-        <div class="job">
-          <h3>Senior UX Designer</h3>
-          <p class="dates">July 2022 – December 2024</p>
-          <p class="org">Esri</p>
-        </div>
-        <div class="job">
-          <h3>Senior Consultant - UX/UI</h3>
-          <p class="dates">May 2017 – June 2022</p>
-          <p class="org">Esri Canada</p>
-        </div>
-        <div class="job">
-          <h3>Design Consultant</h3>
-          <p class="dates">March 2015 – May 2017</p>
-          <p class="org">jcurran-design.com</p>
-        </div>
-        <div class="job">
-          <h3>Information Designer</h3>
-          <p class="dates">August 2010 – March 2015</p>
-          <p class="org">Aegis Mobility</p>
-        </div>
-        <div class="job">
-          <h3>Information Designer</h3>
-          <p class="dates">August 2008 – August 2010</p>
-          <p class="org">Star Solutions</p>
-        </div>
-        <p class="job-more">The full history is on <a href="https://www.linkedin.com/in/jecurran3" rel="noopener">my LinkedIn profile</a>.</p>
+    <section class="band tint" id="about">
+      <div class="grid">
+        <h2 class="col-a">About</h2>
+        <p class="col-b drop">I’ve been designing interfaces and explaining complex systems since 2008 – first as an information designer for wireless network and mobile software companies, then as a design consultant, and since 2017 at Esri Canada and Esri.</p>
+        <p class="col-c drop">My background is in psychology, ergonomics, and information design. That shapes how I work – I start from what people need to do and how they perceive what’s in front of them, then design and build the interface around it.</p>
       </div>
     </section>
 
-    <section class="block band paper" id="education">
-      <h2>Education</h2>
-      <div class="content">
-        <div class="degrees">
-          <div><span class="deg">MA</span><p><strong>Information Design</strong><br>University of Reading<br><span class="place">Reading, UK</span></p></div>
-          <div><span class="deg">MS</span><p><strong>Ergonomics/Psychology</strong><br>North Carolina State University<br><span class="place">Raleigh, NC, USA</span></p></div>
-          <div><span class="deg">BS</span><p><strong>Psychology</strong><br>Tulane University<br><span class="place">New Orleans, LA, USA</span></p></div>
+    <section class="band paper" id="experience">
+      <div class="grid">
+        <h2 class="col-a">Experience</h2>
+        <div class="col-bc drop">
+          <div class="halves">
+            <div class="job">
+              <h3>Senior Consultant - UX/UI</h3>
+              <p>Esri Canada</p>
+              <p class="meta">January 2025 – present</p>
+            </div>
+            <div class="job">
+              <h3>Senior UX Designer</h3>
+              <p>Esri</p>
+              <p class="meta">July 2022 – December 2024</p>
+            </div>
+            <div class="job">
+              <h3>Senior Consultant - UX/UI</h3>
+              <p>Esri Canada</p>
+              <p class="meta">May 2017 – June 2022</p>
+            </div>
+            <div class="job">
+              <h3>Design Consultant</h3>
+              <p>jcurran-design.com</p>
+              <p class="meta">March 2015 – May 2017</p>
+            </div>
+            <div class="job">
+              <h3>Information Designer</h3>
+              <p>Aegis Mobility</p>
+              <p class="meta">August 2010 – March 2015</p>
+            </div>
+            <div class="job">
+              <h3>Information Designer</h3>
+              <p>Star Solutions</p>
+              <p class="meta">August 2008 – August 2010</p>
+            </div>
+          </div>
+          <p class="job-more">The full history is on <a href="https://www.linkedin.com/in/jecurran3" rel="noopener">my LinkedIn profile</a>.</p>
         </div>
+      </div>
+    </section>
 
-        <h3 class="minor">Recent training</h3>
-        <ul class="talks">
-          <li><strong>AI for Design Workflows and Designing AI Experiences</strong><span>Nielsen Norman Group, March and October 2026 – passed the exams for both</span></li>
-          <li><strong>The Modern UX Practitioner and Design Complex UIs with AI</strong><span>Smashing Magazine, June–July 2026</span></li>
-          <li><strong>ArcGIS Experience Builder: Advanced Techniques</strong><span>Esri, February 2026</span></li>
-          <li><strong>Smart Interface Design Patterns</strong><span>Vitaly Friedman, Smashing Magazine, March–April 2025 – a four-week workshop that led to my Certified UX Professional certification</span></li>
-          <li><strong>Dataviz Accessibility</strong><span>Sarah Fossheim, Smashing Magazine, September–October 2025</span></li>
+    <section class="band tint" id="education">
+      <div class="grid">
+        <h2 class="col-a">Education</h2>
+        <ul class="col-b drop entries degrees">
+          <li><strong>MA, Information Design</strong>University of Reading<span>Reading, UK</span></li>
+          <li><strong>MS, Ergonomics/Psychology</strong>North Carolina State University<span>Raleigh, NC, USA</span></li>
+          <li><strong>BS, Psychology</strong>Tulane University<span>New Orleans, LA, USA</span></li>
         </ul>
-
-        <h3 class="minor">Publications</h3>
-        <ul class="pubs">
-          <li>Diagrams and the configuration of telecommunications devices</li>
-          <li>Laying out software architecture diagrams</li>
-          <li>The OSI network communications model in diagrammatic context</li>
-          <li>Effects of relative area on matching heterochromatic stimuli for saturation</li>
-          <li>Supporting good integral and separable task performance with the same display</li>
-        </ul>
+        <div class="col-c drop">
+          <h3>Recent training</h3>
+          <ul class="entries">
+            <li><strong>AI for Design Workflows and Designing AI Experiences</strong><span>Nielsen Norman Group, March and October 2026 – passed the exams for both</span></li>
+            <li><strong>The Modern UX Practitioner and Design Complex UIs with AI</strong><span>Smashing Magazine, June–July 2026</span></li>
+            <li><strong>ArcGIS Experience Builder: Advanced Techniques</strong><span>Esri, February 2026</span></li>
+            <li><strong>Smart Interface Design Patterns</strong><span>Vitaly Friedman, Smashing Magazine, March–April 2025 – a four-week workshop that led to my Certified UX Professional certification</span></li>
+            <li><strong>Dataviz Accessibility</strong><span>Sarah Fossheim, Smashing Magazine, September–October 2025</span></li>
+          </ul>
+        </div>
+        <div class="col-b small">
+          <h3>Tools</h3>
+          <p>Figma, Miro, FigJam, Illustrator, Excel, Claude, Microsoft 365 Copilot, GitHub Copilot, Visual Studio, React, Angular/Bootstrap, browser Inspect tool, whiteboard, pen and paper</p>
+        </div>
+        <div class="col-c small">
+          <h3>Certifications</h3>
+          <ul class="plain">
+            <li>Certified UX Professional (Smashing)</li>
+            <li>UX Certification (NNGroup)</li>
+            <li>ArcGIS Online Administration Associate 2026</li>
+          </ul>
+          <h3>Links</h3>
+          <ul class="plain">
+            <li><a href="https://www.linkedin.com/in/jecurran3" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="col-bc small">
+          <h3>Publications</h3>
+          <ul class="plain pubs">
+            <li>Diagrams and the configuration of telecommunications devices</li>
+            <li>Laying out software architecture diagrams</li>
+            <li>The OSI network communications model in diagrammatic context</li>
+            <li>Effects of relative area on matching heterochromatic stimuli for saturation</li>
+            <li>Supporting good integral and separable task performance with the same display</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="block band yellow contact" id="contact">
-      <h2>Contact</h2>
-      <div class="content">
-        <p>If you have a project, a question about UX/UI design, or a course enquiry, send me a message here. You can also reach me on <a href="https://www.linkedin.com/in/jecurran3" rel="noopener">LinkedIn</a>.</p>
+    <section class="band yellow" id="contact">
+      <div class="grid">
+        <h2 class="col-a">Contact</h2>
+        <div class="col-bc drop">
+          <p class="lead">If you have a project, a question about UX/UI design, or a course enquiry, send me a message here. You can also reach me on <a href="https://www.linkedin.com/in/jecurran3" rel="noopener">LinkedIn</a>.</p>
 
-        <!-- Replace YOUR_FORM_ID with the ID from your Formspree form (see the README). -->
-        <form id="contact-form" action="https://formspree.io/f/xrpkaown" method="POST" novalidate>
-          <div class="field">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" required></textarea>
-          </div>
-          <input type="hidden" name="_subject" value="Message from your website">
-          <div class="hp" aria-hidden="true">
-            <label for="gotcha">Leave this field empty</label>
-            <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-          </div>
-          <button type="submit">Send message</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+          <!-- Replace YOUR_FORM_ID with the ID from your Formspree form (see the README). -->
+          <form id="contact-form" action="https://formspree.io/f/xrpkaown" method="POST" novalidate>
+            <div class="halves">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <input type="hidden" name="_subject" value="Message from your website">
+            <div class="hp" aria-hidden="true">
+              <label for="gotcha">Leave this field empty</label>
+              <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <button type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </section>
 
     <footer class="footer band navy">
-      <p>© <span id="year">2026</span> Jim Curran · Vancouver, British Columbia</p>
+      <div class="grid">
+        <p class="col-all">© <span id="year">2026</span> Jim Curran · Vancouver, British Columbia</p>
+      </div>
     </footer>
   </main>
 
