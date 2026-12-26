@@ -201,6 +201,7 @@ button:disabled { opacity: .6; cursor: wait; }
 .home .brand { justify-self: start; font-size: 1.125rem; padding: .625rem 0; }
 .home .masthead nav { justify-content: space-between; gap: 0 1.25rem; font-size: .9375rem; }
 .home .masthead nav a { padding: .75rem 0; }
+.menu-toggle { display: none; }
 .home .intro { padding-block: 4rem; }
 .home .intro .grid { row-gap: 2rem; }
 .home .intro h1 { font-size: clamp(3.5rem, 11vw, 10rem); white-space: nowrap; }
@@ -281,4 +282,18 @@ button:disabled { opacity: .6; cursor: wait; }
 @media (max-width: 38.75rem) {
   .col-b, .col-c { grid-column: 1 / 7; }
   .halves, .thirds { grid-template-columns: minmax(0, 1fr); }
+}
+/* Phones: the masthead is the name and a chevron that opens the section links.
+   Without scripting, the links stay visible. */
+@media (max-width: 38.75rem) and (scripting: enabled) {
+  .home .brand { grid-column: 1 / 6; }
+  /* The negative margin lines the chevron up with the page edge */
+  .menu-toggle { display: grid; place-items: center; grid-column: 6 / 7; justify-self: end; width: 2.75rem; height: 2.75rem; margin-right: -.875rem; padding: 0; background: none; color: var(--strong); }
+  .menu-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .home .masthead nav { display: none; }
+  .home .menu-toggle[aria-expanded="true"] + nav { display: grid; justify-content: stretch; padding-block: .25rem .5rem; font-size: 1.0625rem; }
+  .home .masthead nav a { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 38.75rem) and (prefers-reduced-motion: no-preference) {
+  .menu-toggle svg { transition: transform .2s ease-out; }
 }

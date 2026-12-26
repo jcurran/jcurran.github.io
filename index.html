@@ -24,7 +24,10 @@
   <header class="masthead band navy">
     <div class="grid">
       <a class="brand col-a" href="#top"><span class="name">Jim Curran</span></a>
-      <nav class="col-bc" aria-label="Sections">
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sections">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m3 6 7 7 7-7"/></svg>
+      </button>
+      <nav class="col-bc" id="sections" aria-label="Sections">
         <a href="#work">Selected work</a>
         <a href="#teaching">Teaching and speaking</a>
         <a href="#about">About</a>
@@ -330,5 +333,6 @@
   </main>
 
   <script src="script.js"></script>
+  <script src="menu.js"></script>
 </body>
 </html>
