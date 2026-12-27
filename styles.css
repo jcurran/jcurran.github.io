@@ -284,6 +284,7 @@ button:disabled { opacity: .6; cursor: wait; }
 @media (max-width: 38.75rem) {
   .col-b, .col-c { grid-column: 1 / 7; }
   .halves, .thirds { grid-template-columns: minmax(0, 1fr); }
+  .home h2 { font-size: 3rem; }
 }
 /* Phones: the project tabs become a menu. The button names the current set and
    the menu lists the others. Previous and Next replace the thumbnails, and sit
