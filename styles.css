@@ -221,6 +221,7 @@ button:disabled { opacity: .6; cursor: wait; }
 .home .work-image img { height: clamp(15rem, 54vw, 35rem); object-fit: cover; object-position: top; background: #ffffff; }
 .home .work-image .show-bottom { object-position: bottom; }
 .home .work-image .show-centre { object-position: center; }
+.home .work-image .show-left { object-position: left; }
 .home .whole-images .work-image img { object-fit: contain; object-position: center; padding: 1.75rem; }
 
 .picker, .picker .work-group { gap: 1.5rem; }
