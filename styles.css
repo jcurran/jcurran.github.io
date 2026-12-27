@@ -152,6 +152,7 @@ button:disabled { opacity: .6; cursor: wait; }
 
 .footer { padding-top: 2rem; padding-bottom: 3rem; font-size: .9rem; color: var(--muted); border-top: 6px solid var(--yellow); }
 .footer p { margin: 0; }
+.leaf { width: 1em; height: 1em; margin-left: .15em; fill: #ff3b41; vertical-align: -.125em; }
 .nowrap { white-space: nowrap; }
 
 @media (max-width: 62rem) {
@@ -246,6 +247,8 @@ button:disabled { opacity: .6; cursor: wait; }
 .entries { display: grid; gap: 1rem; }
 .entries strong, .entries span { display: block; }
 .entries span { font-size: .96875rem; line-height: 1.7; color: var(--muted); }
+/* The joining word between two course titles */
+.entries .and { display: inline; font-size: inherit; line-height: inherit; font-weight: 400; color: inherit; }
 .home h3 + .entries { margin-top: 1rem; }
 .degrees { align-content: start; }
 .degrees span { font-size: inherit; line-height: inherit; }
