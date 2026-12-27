@@ -205,7 +205,7 @@ button:disabled { opacity: .6; cursor: wait; }
 .home .intro { padding-block: 4rem; }
 .home .intro .grid { row-gap: 2rem; }
 .home .intro h1 { font-size: clamp(3.5rem, 11vw, 10rem); white-space: nowrap; }
-.home .role { font-size: 1.25rem; margin-top: 1.625rem; }
+.home .role { font-size: 1.25rem; line-height: 1.3; margin-top: 1.625rem; }
 .home .lede { max-width: none; font-size: clamp(1.4375rem, 2.2vw, 1.9375rem); letter-spacing: 0; margin-bottom: 2rem; }
 .home .footer { padding-block: 1.75rem; font-size: .9375rem; border-top: 0; }
 
@@ -285,6 +285,8 @@ button:disabled { opacity: .6; cursor: wait; }
   .col-b, .col-c { grid-column: 1 / 7; }
   .halves, .thirds { grid-template-columns: minmax(0, 1fr); }
   .home h2 { font-size: 3rem; }
+  .role-dot { display: none; }
+  .role-place { display: block; }
 }
 /* Phones: the project tabs become a menu. The button names the current set and
    the menu lists the others. Previous and Next replace the thumbnails, and sit
