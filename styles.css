@@ -260,7 +260,7 @@ button:disabled { opacity: .6; cursor: wait; }
 .home #teaching .col-c h3 + p { margin-top: 1rem; }
 .job p { line-height: 1.55; }
 /* A period on assignment, nested in the job it belongs to */
-.assignment { margin-top: 1rem; padding-left: var(--gutter); }
+.assignment { margin-top: 1rem; padding-left: 1.3125rem; border-left: 3px solid var(--rule); }
 .home .job-more { font-size: 1rem; margin-top: 1.75rem; }
 
 /* Contact */
